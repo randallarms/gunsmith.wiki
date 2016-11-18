@@ -25,4 +25,4 @@ Type "/giveGun " to get a gun. Gun Names:
 Type "/giveAmmo " to get the corresponding ammunition for that gun (crossbows use bolts).
 
 ### Issues
-Guides & plugin to be updated consistently! This plugin is far from complete, and represents an open-source, work-in-progress project. Please feel free to voice criticism to better the project, as well. Got a problem? Bug, glitch, complaint? Visit the Issues page and let me know, please: https://github.com/randallarms/gunsmith/issues
+Guides & plugin to be updated consistently! This plugin is far from complete, and represents an open-source, work-in-progress project. Please feel free to voice criticism to better the project, as well. Got a problem? Bug, glitch, complaint? Visit the [Issues page](https://github.com/randallarms/gunsmith/issues) and let us know, please!
