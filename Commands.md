@@ -4,24 +4,24 @@ The **commands** in GunSmith are intended for use by ops to distribute guns and 
 
 ### /giveGun
 
-Usage: /<command> <gunName> {player}
+Usage: /(command) (gunName) {player}
 
 ### /giveAmmo
 
-Usage: /<command> <gunName> {player}
+Usage: /(command) (gunName) {player}
 
 ### /getStat
 
-Usage: /<command> <gunName> <stat>
+Usage: /(command) (gunName) (stat)
 
 ### /guns glassBreak
 
-Usage: /<command> glassBreak <true/false>
+Usage: /(command) glassBreak <true/false)
 
 ### /guns language
 
-Usage: /<command> language <languageName>
+Usage: /(command) language (languageName)
 
 ### /guns silentMode
 
-Usage: /<command> silentMode <true/false>
+Usage: /(command) silentMode (true/false)
