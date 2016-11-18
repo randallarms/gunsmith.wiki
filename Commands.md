@@ -16,7 +16,7 @@ Usage: /(command) (gunName) (stat)
 
 ### /guns glassBreak
 
-Usage: /(command) glassBreak <true/false)
+Usage: /(command) glassBreak (true/false)
 
 ### /guns language
 
