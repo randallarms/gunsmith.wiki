@@ -8,6 +8,8 @@ Welcome to the **GunSmith** wiki! [GunSmith](https://www.spigotmc.org/resources/
 Simply hold the item corresponding to the gun, and right click to fire. You will also need the proper ammunition to fire a weapon.
 
 ### Resource Pack
+_Main article: [Resource Pack](https://github.com/randallarms/gunsmith/wiki/Resource-Pack)_
+
 GunSmith works best with a custom resource pack that displays the base items as the corresponding firearm. A specialty resource pack is included in our GitHub project repository, and can be directly downloaded [here](https://github.com/randallarms/gunsmith/raw/master/resources/GunSmith%20%5BResources%5D.zip).
 
 ### Commands
