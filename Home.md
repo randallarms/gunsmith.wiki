@@ -11,6 +11,8 @@ Simply hold the item corresponding to the gun, and right click to fire. You will
 GunSmith works best with a custom resource pack that displays the base items as the corresponding firearm. A specialty resource pack is included in our GitHub project repository, and can be directly downloaded [here](https://github.com/randallarms/gunsmith/raw/master/resources/GunSmith%20%5BResources%5D.zip).
 
 ### Commands
+_Main article: [Commands](https://github.com/randallarms/gunsmith/wiki/Commands)_
+
 Type "/giveGun " to get a gun. Gun Names:
 
 * "sniper" for a Sniper Rifle (base item: feather)
