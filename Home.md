@@ -1,5 +1,5 @@
 # GunSmith
-**v0.7.2**, by **Kraken** @ [Spigot](https://www.spigotmc.org/members/kraken_.287802/)
+**v0.9.3** (*WarZone*), by **Kraken** @ [Spigot](https://www.spigotmc.org/members/kraken_.287802/)
 
 ***
 
