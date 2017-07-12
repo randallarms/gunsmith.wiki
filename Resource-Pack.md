@@ -2,4 +2,4 @@ GunSmith uses a custom **resource pack** to display 3D item models of guns in-ga
 
 ### Download
 
-The specialty resource pack is included in our GitHub project repository, and can be directly downloaded [here](https://github.com/randallarms/gunsmith/raw/master/resources/GunSmith%20%5BResources%5D.zip).
+The specialty resource pack is included in our GitHub project repository, and can be directly downloaded [here](https://github.com/randallarms/gunsmith/blob/master/resources/GunSmithPackV3.zip).
